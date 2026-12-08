@@ -13,8 +13,14 @@ function Plantes({ nom, prix, categorie, arrosage, image, description }) {
       <Card.Body>
         <Card.Title>{nom}</Card.Title>
         <Card.Text>{categorie}</Card.Text>
-        <Card.Text>{prix}</Card.Text>
-        <Card.Text>{arrosage}</Card.Text>
+        <Card.Text>${prix}</Card.Text>
+        <div>
+          {arrosage === "Faible"
+            ? "💧"
+            : arrosage === "Modéré"
+              ? "💧💧"
+              : "💧💧💧"}
+        </div>
         <Card.Text>{description}</Card.Text>
         <Button variant="primary">Details</Button>
       </Card.Body>
